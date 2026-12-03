@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 Sarath Oruganti
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+DATA CARVE-OUT — READ THIS. The MIT license above covers only the skill's
+own text and code in this repository (the specification, the playbook, the
+documentation, the example, and the scripts). It does NOT cover the
+Samsaadhanii data: the Bhagavad Gita analysis records (`analysis.json`,
+`slokas.json`, `chapters.json`) are NOT included in this repository, are
+NOT licensed under the MIT license, and remain the work of the Samsaadhanii
+e-reader, Computational Linguistics Group, University of Hyderabad,
+developed under the guidance of Prof. Amba Kulkarni. Each user fetches
+that data from Samsaadhanii's own public data directory
+(https://ereaders.samsaadhanii.in/books/data/books/श्रीमद्भगवद्गीता/)
+and uses it under the permission to render Samsaadhanii books granted by
+Prof. Kulkarni on 14 November 2026, with attribution, non-commercially.
+Do not redistribute the fetched data files as if they were covered by
+this license. The golden recitation recordings are likewise not included
+and are not covered by any permission in this repository.

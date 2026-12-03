@@ -1,0 +1,7 @@
+# Fetched Samsaadhanii data — never commit this. Every user fetches it
+# from the source (see README.md Quick start, step 2). The fetch-it-yourself
+# model is what keeps this skill inside the permission to render.
+data/
+__pycache__/
+*.pyc
+final_ch*.js
